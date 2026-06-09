@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Inter', ui-sans-serif, system-ui;
+}
+
+body {
+  @apply bg-slate-50 text-slate-900;
+}
+
+/* Esto arregla que las tarjetas se estiren feo */
+main {
+  @apply p-0 m-0 w-full;
+}
